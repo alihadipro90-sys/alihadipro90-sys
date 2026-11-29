@@ -66,5 +66,5 @@ I'm a **BS Software Engineering** student at the **University of Gujrat** (7th S
 - **Email:** alihadipro90@gmail.com[cite: 1]
 - **GitHub:** [github.com/alihadipro90-sys](https://github.com/alihadipro90-sys)
 - **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_USERNAME](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
-- **Portfolio:** [YOUR_PORTFOLIO_URL](https://YOUR_PORTFOLIO_URL)
-- **Location:** Gujrat, Punjab, Pakistan[cite: 1]
+- **Portfolio:** [YOUR_PORTFOLIO_URL](https://hadistudio.netlify.app/)
+- **Location:** Rawalpindi, Punjab, Pakistan[cite: 1]
